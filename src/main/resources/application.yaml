@@ -1,0 +1,46 @@
+server:
+  port: 8089
+
+spring:
+  application:
+    name: book-my-ticket
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/book-my-ticket?createDatabaseIfNotExist=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: your-email@gmail.com
+    password: YOUR_16_CHARACTER_APP_PASSWORD
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+        debug: true
+
+admin:
+  email: admin@gmail.com
+  password: admin
+
+cloudinary:
+  url: cloudinary://YOUR_API_KEY:YOUR_API_SECRET@YOUR_CLOUD_NAME
