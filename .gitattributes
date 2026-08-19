@@ -1,2 +1,8 @@
-/mvnw text eol=lf
-*.cmd text eol=crlf
+# Java source files
+*.java linguist-language=Java linguist-detectable=true
+
+# Thymeleaf HTML templates
+*.html linguist-detectable=false
+
+# CSS files
+*.css linguist-detectable=false
